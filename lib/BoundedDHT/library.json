@@ -1,0 +1,8 @@
+{
+  "name": "BoundedDHT",
+  "version": "1.4.6+aiot.1",
+  "description": "Local Adafruit DHT 1.4.6 fork with elapsed-time pulse/frame bounds on ESP32",
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
